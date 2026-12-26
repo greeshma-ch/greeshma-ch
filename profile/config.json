@@ -1,0 +1,119 @@
+{
+  "username": "greeshma-ch",
+  "name": "Greeshma",
+  "role": "Full-stack and AI engineer building practical, safety-focused applications",
+  "location": "Hyderabad, Telangana, India",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "hash": "",
+      "message": "feat: building a voice-first order desk for small food businesses",
+      "date": "2026-12"
+    },
+    {
+      "hash": "",
+      "message": "learn: explore AWS, RAG pipelines, and AI agent systems",
+      "date": "2026-08"
+    },
+    {
+      "hash": "",
+      "message": "ship: release voice-first civic tech and safety tools",
+      "date": "2026-03"
+    },
+    {
+      "hash": "",
+      "message": "chore: start building on GitHub in 2025",
+      "date": "2025-01"
+    }
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "C++",
+    "React",
+    "Node.js",
+    "FastAPI",
+    "AWS",
+    "GCP",
+    "DynamoDB",
+    "MongoDB",
+    "Docker",
+    "Redis",
+    "Playwright",
+    "RAG",
+    "Vertex AI"
+  ],
+  "projects": [
+    {
+      "name": "DRISHTI",
+      "repo": "https://github.com/greeshma-ch/DRISHTI",
+      "description": "A safety-first AI walking companion for blind and low-vision users, backed by 311 passing tests across 26 files.",
+      "language": "TypeScript",
+      "tags": ["Accessibility", "TensorFlow", "FastAPI"]
+    },
+    {
+      "name": "Shaadi-seating",
+      "repo": "https://github.com/greeshma-ch/Shaadi-seating",
+      "description": "An AWS-powered wedding seating optimizer delivering 60/60 optimal runs, 0 hard violations, and a live Amplify demo.",
+      "language": "Python",
+      "tags": ["AWS", "Optimization", "React"]
+    },
+    {
+      "name": "Support-triage-agent",
+      "repo": "https://github.com/greeshma-ch/Support-triage-agent",
+      "description": "A deployed RAG support agent ranked in the top 2% out of 12,885 participants, with grounded confidence-scored escalation.",
+      "language": "Python",
+      "tags": ["RAG", "FastAPI", "Vertex AI"]
+    },
+    {
+      "name": "Bugsnare",
+      "repo": "https://github.com/greeshma-ch/Bugsnare",
+      "description": "An open-source AI agent that reproduces browser bugs, writes Playwright tests, and verifies fixes through deterministic replay.",
+      "language": "TypeScript",
+      "tags": ["AI Agents", "Playwright", "Testing"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sublabel": "greeshma-ch",
+      "url": "https://github.com/greeshma-ch",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sublabel": "ch-greeshmanjali",
+      "url": "https://www.linkedin.com/in/ch-greeshmanjali",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sublabel": "greeshmach0@gmail.com",
+      "url": "mailto:greeshmach0@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "Repositories",
+      "sublabel": "All projects",
+      "url": "https://github.com/greeshma-ch?tab=repositories",
+      "icon": "code"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F4F8FD",
+      "border": "#D3E2F4",
+      "text": "#0B1528",
+      "secondaryText": "#4B6484",
+      "squares": ["#E6EFFA", "#BAE6FD", "#60A5FA", "#2563EB", "#1E40AF"]
+    },
+    "dark": {
+      "card": "#0B1120",
+      "border": "#0F1E36",
+      "text": "#F1F5F9",
+      "secondaryText": "#94A3B8",
+      "squares": ["#0F1E36", "#163567", "#1D4ED8", "#2563EB", "#38BDF8"]
+    }
+  }
+}
