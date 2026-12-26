@@ -60,11 +60,6 @@
   </style>
   <rect x="0.5" y="0.5" width="629" height="319" rx="14" fill="#F4F8FD" stroke="#D3E2F4" stroke-width="1"/>
   <text class="fade-item" style="--d:0.05s" x="28" y="38" font-size="16" font-weight="700" fill="#0B1528">GitHub Stats</text>
-  <g transform="translate(514, 18)">
-    <rect x="0" y="0" width="92" height="22" rx="6" fill="#E6EFFA" stroke="#D3E2F4" stroke-width="1"/>
-    <rect x="8" y="7" width="8" height="8" rx="2" fill="#2563EB"/>
-    <text x="21" y="15" font-size="10.5" fill="#4B6484">Sample data</text>
-  </g>
   <rect x="85" y="248" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="85" y="230" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="85" y="212" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
@@ -84,7 +79,7 @@
   <rect class="drop-sq" style="--d:0.370s" x="85" y="140" width="36" height="14" rx="3" fill="#2563EB"/>
   <rect class="drop-sq" style="--d:0.415s" x="85" y="122" width="36" height="14" rx="3" fill="#1E40AF"/>
   <rect class="drop-sq" style="--d:0.460s" x="85" y="104" width="36" height="14" rx="3" fill="#1E40AF"/>
-  <text class="fade-item" style="--d:0.555s" x="103" y="94" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">412</text>
+  <text class="fade-item" style="--d:0.555s" x="103" y="94" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">392</text>
   <text x="103" y="288" font-size="13" text-anchor="middle" fill="#4B6484">Commits</text>
   <rect x="191" y="248" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="191" y="230" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
@@ -98,11 +93,7 @@
   <rect x="191" y="86" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect class="drop-sq" style="--d:0.200s" x="191" y="248" width="36" height="14" rx="3" fill="#BAE6FD"/>
   <rect class="drop-sq" style="--d:0.245s" x="191" y="230" width="36" height="14" rx="3" fill="#BAE6FD"/>
-  <rect class="drop-sq" style="--d:0.290s" x="191" y="212" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <rect class="drop-sq" style="--d:0.335s" x="191" y="194" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <rect class="drop-sq" style="--d:0.380s" x="191" y="176" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <rect class="drop-sq" style="--d:0.425s" x="191" y="158" width="36" height="14" rx="3" fill="#2563EB"/>
-  <text class="fade-item" style="--d:0.520s" x="209" y="148" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">38</text>
+  <text class="fade-item" style="--d:0.340s" x="209" y="220" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">3</text>
   <text x="209" y="288" font-size="13" text-anchor="middle" fill="#4B6484">PRs</text>
   <rect x="297" y="248" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="297" y="230" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
@@ -115,11 +106,7 @@
   <rect x="297" y="104" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="297" y="86" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect class="drop-sq" style="--d:0.300s" x="297" y="248" width="36" height="14" rx="3" fill="#BAE6FD"/>
-  <rect class="drop-sq" style="--d:0.345s" x="297" y="230" width="36" height="14" rx="3" fill="#BAE6FD"/>
-  <rect class="drop-sq" style="--d:0.390s" x="297" y="212" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <rect class="drop-sq" style="--d:0.435s" x="297" y="194" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <rect class="drop-sq" style="--d:0.480s" x="297" y="176" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <text class="fade-item" style="--d:0.575s" x="315" y="166" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">19</text>
+  <text class="fade-item" style="--d:0.395s" x="315" y="238" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">0</text>
   <text x="315" y="288" font-size="13" text-anchor="middle" fill="#4B6484">Issues</text>
   <rect x="403" y="248" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="403" y="230" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
@@ -132,12 +119,7 @@
   <rect x="403" y="104" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="403" y="86" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect class="drop-sq" style="--d:0.400s" x="403" y="248" width="36" height="14" rx="3" fill="#BAE6FD"/>
-  <rect class="drop-sq" style="--d:0.445s" x="403" y="230" width="36" height="14" rx="3" fill="#BAE6FD"/>
-  <rect class="drop-sq" style="--d:0.490s" x="403" y="212" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <rect class="drop-sq" style="--d:0.535s" x="403" y="194" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <rect class="drop-sq" style="--d:0.580s" x="403" y="176" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <rect class="drop-sq" style="--d:0.625s" x="403" y="158" width="36" height="14" rx="3" fill="#2563EB"/>
-  <text class="fade-item" style="--d:0.720s" x="421" y="148" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">64</text>
+  <text class="fade-item" style="--d:0.495s" x="421" y="238" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">0</text>
   <text x="421" y="288" font-size="13" text-anchor="middle" fill="#4B6484">Stars</text>
   <rect x="509" y="248" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="509" y="230" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
@@ -153,6 +135,7 @@
   <rect class="drop-sq" style="--d:0.545s" x="509" y="230" width="36" height="14" rx="3" fill="#BAE6FD"/>
   <rect class="drop-sq" style="--d:0.590s" x="509" y="212" width="36" height="14" rx="3" fill="#60A5FA"/>
   <rect class="drop-sq" style="--d:0.635s" x="509" y="194" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <text class="fade-item" style="--d:0.730s" x="527" y="184" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">18</text>
+  <rect class="drop-sq" style="--d:0.680s" x="509" y="176" width="36" height="14" rx="3" fill="#60A5FA"/>
+  <text class="fade-item" style="--d:0.775s" x="527" y="166" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">19</text>
   <text x="527" y="288" font-size="13" text-anchor="middle" fill="#4B6484">Repos</text>
 </svg>
