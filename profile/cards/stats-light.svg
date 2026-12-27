@@ -79,7 +79,7 @@
   <rect class="drop-sq" style="--d:0.370s" x="85" y="140" width="36" height="14" rx="3" fill="#2563EB"/>
   <rect class="drop-sq" style="--d:0.415s" x="85" y="122" width="36" height="14" rx="3" fill="#1E40AF"/>
   <rect class="drop-sq" style="--d:0.460s" x="85" y="104" width="36" height="14" rx="3" fill="#1E40AF"/>
-  <text class="fade-item" style="--d:0.555s" x="103" y="94" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">393</text>
+  <text class="fade-item" style="--d:0.555s" x="103" y="94" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">397</text>
   <text x="103" y="288" font-size="13" text-anchor="middle" fill="#4B6484">Commits</text>
   <rect x="191" y="248" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
   <rect x="191" y="230" width="36" height="14" rx="3" fill="#E6EFFA" opacity="0.5"/>
@@ -136,6 +136,6 @@
   <rect class="drop-sq" style="--d:0.590s" x="509" y="212" width="36" height="14" rx="3" fill="#60A5FA"/>
   <rect class="drop-sq" style="--d:0.635s" x="509" y="194" width="36" height="14" rx="3" fill="#60A5FA"/>
   <rect class="drop-sq" style="--d:0.680s" x="509" y="176" width="36" height="14" rx="3" fill="#60A5FA"/>
-  <text class="fade-item" style="--d:0.775s" x="527" y="166" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">19</text>
+  <text class="fade-item" style="--d:0.775s" x="527" y="166" font-size="14" font-weight="700" text-anchor="middle" fill="#0B1528">20</text>
   <text x="527" y="288" font-size="13" text-anchor="middle" fill="#4B6484">Repos</text>
 </svg>
